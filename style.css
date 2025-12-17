@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body {
+    background-color: #0C1421;
+
+}
+
+.main {
+    background-color: white;
+    width: 70%;
+    padding: 15px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.left-side {
+    margin-top: 60px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.intro {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+.intro h1 {
+    padding-bottom: 10px;
+    font-family: "SF Pro Rounded";
+
+}
+
+.intro p {
+    font-family: "SF Pro Rounded";
+    font-weight: 500;
+    padding: 0 65px;
+}
+
+
+.email,
+.password {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+
+
+}
+
+.password {
+    position: relative;
+}
+
+.password .fa-eye {
+    position: absolute;
+    right: 14px;
+    top: 37px;
+    cursor: pointer;
+}
+
+#email {
+    box-shadow: 2px 2px 2px #888888;
+}
+
+label {
+    color: black;
+    font-size: .9rem;
+    font-weight: 300;
+    padding-bottom: 7px;
+
+}
+
+input {
+    padding: 11px;
+    color: black;
+    border-radius: 10px;
+    border: 1px solid grey;
+    width: 300px;
+    background-color: #F7FBFF;
+}
+
+.forget {
+    text-decoration: none;
+    padding: 10px 0 10px 15px;
+    position: relative;
+    left: 77px;
+    bottom: 20px;
+}
+
+.forget a {
+    text-decoration: none;
+    color: blue;
+}
+
+#btnSignIn {
+    width: 300px;
+    padding: 11px;
+    background-color: #0C1421;
+    border: none;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.or hr {
+    background-color: #0C1421;
+}
+
+#btnGoogle,
+#btnFacebook {
+    text-decoration: none;
+    width: 300px;
+    padding: 11px;
+    background-color: #F7FBFF;
+    border: none;
+    border-radius: 10px;
+
+}
+
+#btnGoogle a {
+    color: black;
+}
+
+#btnFacebook a {
+    color: black;
+}
+
+a {
+    color: blue;
+}
+
+span {
+    padding: 6px 0;
+    font-family: "Roboto";
+}
+
+img {
+    width: 100%;
+    border-radius: 4px;
+}
